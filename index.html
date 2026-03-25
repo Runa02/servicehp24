@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Servis HP & Laptop cepat, murah, bergaransi. Bisa ditunggu. Konsultasi gratis via WhatsApp.">
+    <title>Servis 24 | Servis Laptop & HP Bergaransi</title>
+    <link href="dist/output.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        body { background-color: #f8fafc; color: #334155; font-family: 'Plus Jakarta Sans', sans-serif; }
+        /* Gradient lebih soft: Light Blue ke Soft Indigo */
+        .hero-gradient { background: linear-gradient(135deg, #60a5fa 0%, #818cf8 100%); }
+        .wa-float { position: fixed; bottom: 25px; right: 25px; z-index: 100; animation: pulse 2s infinite; }
+        @keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.05); } 100% { transform: scale(1); } }
+        .soft-shadow { box-shadow: 0 10px 30px -10px rgba(0,0,0,0.05); }
+    </style>
+</head>
+<body class="antialiased">
+
+    <a href="https://wa.me/628123456789" class="wa-float bg-[#25D366] text-white px-6 py-3 rounded-full shadow-lg flex items-center justify-center gap-2 hover:bg-[#20ba5a] transition-all">
+        <i class="fab fa-whatsapp text-xl"></i>
+        <span class="font-bold text-sm">Konsultasi via WA</span>
+    </a>
+
+    <nav class="bg-white/80 backdrop-blur-md sticky top-0 z-40 border-b border-slate-100">
+        <div class="max-w-6xl mx-auto px-6 h-16 flex justify-between items-center">
+
+            <!-- Logo -->
+            <div class="flex items-center gap-3">
+                <img src="/img/logo-24.png" alt="Logo Konter 24" class="w-10 h-10 object-contain">
+                
+                <span class="text-xl font-extrabold text-slate-800 tracking-tight leading-none">
+                    SERVICE <span class="text-blue-500">24</span>
+                </span>
+            </div>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex gap-8 font-bold text-slate-500 text-sm uppercase tracking-wide">
+                <a href="#layanan" class="hover:text-blue-500 transition">Layanan</a>
+                <a href="#harga" class="hover:text-blue-500 transition">Harga</a>
+                <a href="#keunggulan" class="hover:text-blue-500 transition">Keunggulan</a>
+                <a href="#gallery" class="hover:text-blue-500 transition">Gallery</a>
+                <a href="#lokasi" class="hover:text-blue-500 transition">Lokasi</a>
+            </div>
+
+            <!-- CTA Desktop -->
+            <a href="tel:081234567890" 
+            class="hidden md:flex bg-slate-100 text-slate-700 px-4 py-2 rounded-lg font-bold text-sm items-center gap-2 hover:bg-blue-50 transition">
+                <i class="fas fa-phone-alt text-blue-500"></i>
+                <span>(0812) 3456-7890</span>
+            </a>
+
+            <!-- Hamburger -->
+            <button id="menu-btn" class="md:hidden text-slate-700 text-2xl focus:outline-none">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="absolute md:hidden px-6 pb-6 top-16 left-0 w-full bg-white/80 backdrop-blur-md shadow-md transform scale-y-0 opacity-0 origin-top transition-all duration-300 ease-in-out">
+            <div class="flex flex-col gap-4 font-bold text-slate-600 text-sm uppercase mt-5">
+                <a href="#layanan" class="hover:text-blue-500">Layanan</a>
+                <a href="#harga" class="hover:text-blue-500">Harga</a>
+                <a href="#keunggulan" class="hover:text-blue-500">Keunggulan</a>
+                <a href="#gallery" class="hover:text-blue-500">Gallery</a>
+                <a href="#lokasi" class="hover:text-blue-500">Lokasi</a>
+
+                <a href="tel:081234567890" 
+                class="mt-4 bg-blue-500 text-white text-center py-3 rounded-xl">
+                Hubungi Sekarang
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative text-white py-24 px-6 overflow-hidden flex items-center min-h-[600px]">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1920&q=80" 
+                alt="Workshop Background" 
+                class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-slate-900/75 backdrop-blur-[2px]"></div>
+        </div>
+
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-6">
+                Servis Laptop & HP <br> 
+                <span class="text-amber-300 italic">Bisa Ditunggu & Berkualitas</span>
+            </h1>
+            
+            <p class="text-slate-200 text-lg md:text-xl opacity-90 leading-relaxed max-w-2xl mx-auto mb-10">
+                Nggak perlu nunggu berhari-hari. Spesialis ganti LCD, Baterai, hingga perbaikan Motherboard dengan harga transparan dan sparepart berkualitas.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="#layanan" class="w-full sm:w-auto bg-amber-300 text-amber-900 px-10 py-4 rounded-2xl font-bold text-lg hover:bg-amber-400 transition shadow-xl shadow-amber-900/20">
+                    Cek Biaya Servis
+                </a>
+                <a href="https://wa.me/yournumber" class="w-full sm:w-auto bg-white/10 border border-white/30 backdrop-blur-md text-white px-10 py-4 rounded-2xl font-bold text-lg hover:bg-white/20 transition">
+                    <i class="fab fa-whatsapp mr-2"></i>Konsultasi Gratis
+                </a>
+            </div>
+
+            <div class="mt-12 flex justify-center items-center gap-8 text-slate-300 text-sm font-medium">
+                <div class="flex items-center gap-2">
+                    <i class="fas fa-check-circle text-amber-300"></i> Cek Gratis
+                </div>
+                <div class="flex items-center gap-2">
+                    <i class="fas fa-check-circle text-amber-300"></i> Selesai Kilat
+                </div>
+                <div class="flex items-center gap-2">
+                    <i class="fas fa-check-circle text-amber-300"></i> Sparepart Berkualitas
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="layanan" class="max-w-6xl mx-auto px-6 py-24">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-extrabold text-slate-800">Layanan Spesialis Kami</h2>
+            <div class="w-16 h-1 bg-blue-400 mx-auto mt-4 rounded-full"></div>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-[2rem] soft-shadow border border-slate-50 hover:border-blue-200 transition-all group">
+                <div class="w-14 h-14 bg-blue-50 rounded-2xl flex items-center justify-center text-blue-500 mb-6 group-hover:bg-blue-500 group-hover:text-white transition-all">
+                    <i class="fas fa-mobile-alt text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-4 text-slate-800">Smartphone</h3>
+                <ul class="text-slate-500 space-y-3 text-sm">
+                    <li class="flex items-center"><i class="fas fa-check text-blue-400 mr-3 text-xs"></i> Ganti LCD (Original/OEM)</li>
+                    <li class="flex items-center"><i class="fas fa-check text-blue-400 mr-3 text-xs"></i> Ganti Baterai Health 100%</li>
+                    <li class="flex items-center"><i class="fas fa-check text-blue-400 mr-3 text-xs"></i> IC Power & Sinyal</li>
+                    <li class="flex items-center"><i class="fas fa-check text-blue-400 mr-3 text-xs"></i> Lupa Pola / Akun Google</li>
+                </ul>
+            </div>
+
+            <div class="bg-white p-8 rounded-[2rem] soft-shadow border border-slate-50 hover:border-blue-200 transition-all group">
+                <div class="w-14 h-14 bg-blue-50 rounded-2xl flex items-center justify-center text-blue-500 mb-6 group-hover:bg-blue-500 group-hover:text-white transition-all">
+                    <i class="fas fa-laptop text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-4 text-slate-800">Laptop</h3>
+                <ul class="text-slate-500 space-y-3 text-sm">
+                    <li class="flex items-center"><i class="fas fa-check text-blue-400 mr-3 text-xs"></i> Upgrade SSD & RAM</li>
+                    <li class="flex items-center"><i class="fas fa-check text-blue-400 mr-3 text-xs"></i> Ganti Keyboard & Layar</li>
+                    <li class="flex items-center"><i class="fas fa-check text-blue-400 mr-3 text-xs"></i> Mati Total / Kena Air</li>
+                    <li class="flex items-center"><i class="fas fa-check text-blue-400 mr-3 text-xs"></i> Instalasi OS & Software</li>
+                </ul>
+            </div>
+
+            <div class="bg-blue-50 p-8 rounded-[2rem] border border-blue-100 flex flex-col justify-between">
+                <div>
+                    <div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center text-blue-500 mb-6 shadow-sm">
+                        <i class="fas fa-comments text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-slate-800">Konsultasi & Estimasi</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">
+                        Nggak usah bingung soal harga. Chat admin kami, sebutkan kendalanya, dan dapatkan estimasi biaya servis secara instan.
+                    </p>
+                </div>
+                <a href="https://wa.me/628123456789" class="mt-8 bg-blue-500 text-white w-full py-3 rounded-xl font-bold text-sm hover:bg-blue-600 transition shadow-md shadow-blue-200 text-center">
+                    Cek Harga Sekarang
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="harga" class="bg-slate-50 py-24 px-6">
+        <div class="max-w-5xl mx-auto text-center mb-16">
+            <span class="text-blue-600 font-bold tracking-widest uppercase text-sm">Pricelist</span>
+            <h2 class="text-4xl font-extrabold text-slate-900 mt-2">Estimasi Biaya Servis</h2>
+            <div class="w-20 h-1.5 bg-blue-500 mx-auto mt-4 rounded-full"></div>
+            <p class="text-slate-500 mt-6 text-lg">Transparan & kompetitif. Harga final ditentukan setelah pengecekan teknisi.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+            <div class="group bg-white p-8 rounded-3xl shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 border border-slate-100 text-center">
+                <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-blue-500 transition-colors duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-blue-500 group-hover:text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                    </svg>
+                </div>
+                <h3 class="font-bold text-xl text-slate-800 mb-2">Ganti LCD</h3>
+                <div class="flex items-center justify-center gap-1 mb-4">
+                    <span class="text-slate-400 text-sm italic">Mulai dari</span>
+                    <p class="text-blue-600 font-black text-3xl">Rp 150K</p>
+                </div>
+                <ul class="text-sm text-slate-500 space-y-2 mb-8 text-left inline-block">
+                    <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Original / OEM</li>
+                    <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Garansi Terjamin</li>
+                </ul>
+            </div>
+
+            <div class="group bg-white p-8 rounded-3xl shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 border border-slate-100 text-center relative overflow-hidden">
+                <div class="absolute top-0 right-0 bg-blue-500 text-white text-[10px] font-bold px-4 py-1 rounded-bl-xl uppercase tracking-wider">Populer</div>
+                <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-blue-500 transition-colors duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-blue-500 group-hover:text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                    </svg>
+                </div>
+                <h3 class="font-bold text-xl text-slate-800 mb-2">Ganti Baterai</h3>
+                <div class="flex items-center justify-center gap-1 mb-4">
+                    <span class="text-slate-400 text-sm italic">Mulai dari</span>
+                    <p class="text-blue-600 font-black text-3xl">Rp 80K</p>
+                </div>
+                <ul class="text-sm text-slate-500 space-y-2 mb-8 text-left inline-block">
+                    <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Health 100%</li>
+                    <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> High Capacity</li>
+                </ul>
+            </div>
+
+            <div class="group bg-white p-8 rounded-3xl shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 border border-slate-100 text-center">
+                <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-blue-500 transition-colors duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-blue-500 group-hover:text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 4a2 2 0 114 0v1a1 1 0 001 1h3a1 1 0 011 1v3a1 1 0 01-1 1h-1a2 2 0 100 4h1a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-1a2 2 0 10-4 0v1a1 1 0 01-1 1H7a1 1 0 01-1-1v-3a1 1 0 011-1h1a2 2 0 100-4H7a1 1 0 01-1-1V7a1 1 0 011-1h3a1 1 0 001-1V4z" />
+                    </svg>
+                </div>
+                <h3 class="font-bold text-xl text-slate-800 mb-2">Servis Ringan</h3>
+                <div class="flex items-center justify-center gap-1 mb-4">
+                    <span class="text-slate-400 text-sm italic">Mulai dari</span>
+                    <p class="text-blue-600 font-black text-3xl">Rp 50K</p>
+                </div>
+                <ul class="text-sm text-slate-500 space-y-2 mb-8 text-left inline-block">
+                    <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Cek Masalah</li>
+                    <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Cleaning Internal</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="keunggulan" class="bg-white py-24 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="bg-slate-50 p-8 rounded-3xl border border-slate-100">
+                        <i class="fas fa-shield-alt text-3xl text-blue-400 mb-4"></i>
+                        <h4 class="font-bold text-slate-800">Garansi 90 Hari</h4>
+                        <p class="text-xs text-slate-400 mt-2 leading-relaxed">Bebas biaya klaim jika ada kendala ulang.</p>
+                    </div>
+                    <div class="bg-slate-50 p-8 rounded-3xl border border-slate-100 mt-10">
+                        <i class="fas fa-user-check text-3xl text-blue-400 mb-4"></i>
+                        <h4 class="font-bold text-slate-800">Teknisi Sertifikasi</h4>
+                        <p class="text-xs text-slate-400 mt-2 leading-relaxed">Bukan teknisi abal-abal, unit aman.</p>
+                    </div>
+                </div>
+                <div>
+                    <h2 class="text-3xl font-extrabold mb-6 leading-tight text-slate-800">Kenapa Harus di <span class="text-blue-500">Konter Servis 24?</span></h2>
+                    <div class="space-y-6">
+                        <div class="flex gap-4">
+                            <div class="bg-blue-50 p-3 rounded-xl text-blue-500 h-fit"><i class="fas fa-search-dollar"></i></div>
+                            <div>
+                                <h5 class="font-bold text-slate-800">Cek Kerusakan Gratis</h5>
+                                <p class="text-sm text-slate-500 mt-1">Dicek dulu sampai ketemu masalahnya. Nggak jadi servis? Tenang, tetep GRATIS.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="bg-blue-50 p-3 rounded-xl text-blue-500 h-fit"><i class="fas fa-eye"></i></div>
+                            <div>
+                                <h5 class="font-bold text-slate-800">Transparansi Total</h5>
+                                <p class="text-sm text-slate-500 mt-1">Proses servis bisa dilihat langsung. Tidak ada sparepart yang disembunyikan atau ditukar.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="max-w-6xl mx-auto px-6 py-24">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-extrabold text-slate-800">Hasil Servis Kami</h2>
+            <p class="text-slate-500 mt-3">Beberapa dokumentasi pengerjaan teknisi kami</p>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <img src="https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5" class="rounded-xl object-cover h-40 w-full">
+            <img src="https://images.unsplash.com/photo-1580910051074-3eb694886505" class="rounded-xl object-cover h-40 w-full">
+            <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7" class="rounded-xl object-cover h-40 w-full">
+            <img src="https://images.unsplash.com/photo-1601972599720-36938d4ecd31" class="rounded-xl object-cover h-40 w-full">
+        </div>
+    </section>
+
+    <section id="lokasi" class="max-w-6xl mx-auto px-6 py-20">
+        <div class="bg-slate-900 rounded-[3rem] p-8 md:p-12 text-white overflow-hidden relative shadow-2xl shadow-blue-900/20">
+            <div class="absolute top-0 right-0 w-64 h-64 bg-blue-500/10 rounded-full blur-3xl -mr-32 -mt-32"></div>
+            
+            <div class="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <span class="text-blue-400 font-bold text-sm tracking-widest uppercase mb-4 block">Lokasi Workshop</span>
+                    <h2 class="text-3xl md:text-4xl font-extrabold mb-8">Mampir ke Bengkel Gadget Kami</h2>
+                    
+                    <div class="space-y-6 mb-10">
+                        <div class="flex items-start gap-4 text-slate-300">
+                            <div class="w-12 h-12 bg-white/5 rounded-xl flex items-center justify-center shrink-0 border border-white/10">
+                                <i class="fas fa-map-marker-alt text-amber-300 text-xl"></i>
+                            </div>
+                            <div>
+                                <p class="font-bold text-white text-lg">Alamat Lengkap</p>
+                                <p class="text-slate-400 leading-relaxed">Ruko Sentra Tech, Blok A2, No. 12 <br> Jakarta Selatan, Indonesia</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 text-slate-300">
+                            <div class="w-12 h-12 bg-white/5 rounded-xl flex items-center justify-center shrink-0 border border-white/10">
+                                <i class="fas fa-clock text-blue-400 text-xl"></i>
+                            </div>
+                            <div>
+                                <p class="font-bold text-white text-lg">Jam Operasional</p>
+                                <p class="text-slate-400">Senin - Sabtu: 09:00 - 20:00 WIB</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="https://maps.app.goo.gl/1S7u2BjVtX9Z796A8" target="_blank" class="inline-flex items-center gap-3 bg-white text-slate-900 px-8 py-4 rounded-2xl font-bold shadow-xl hover:bg-blue-50 transition-all group">
+                        <i class="fas fa-directions text-blue-500 group-hover:scale-110 transition-transform"></i> 
+                        Buka di Google Maps
+                    </a>
+                </div>
+
+                <div class="w-full h-[350px] rounded-[2rem] overflow-hidden border-4 border-white/5 shadow-inner relative group">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d247.32976852683808!2d112.7093845848116!3d-7.322830430907681!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd7fd3367aa18e3%3A0x114d9f4fd6701470!2sWarkop%20Wapi!5e0!3m2!1sen!2sid!4v1774440272055!5m2!1sen!2sid" 
+                        class="w-full h-full border-0 grayscale-[0.3] contrast-[1.1] group-hover:grayscale-0 transition-all duration-500"
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-white py-24 px-6">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-extrabold text-center text-slate-800 mb-12">Pertanyaan Umum</h2>
+
+            <div class="space-y-6">
+                <div>
+                    <h4 class="font-bold text-slate-800">Berapa lama servis?</h4>
+                    <p class="text-slate-500 text-sm mt-2">Rata-rata 30 menit – 2 jam tergantung kerusakan.</p>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-slate-800">Apakah ada garansi?</h4>
+                    <p class="text-slate-500 text-sm mt-2">Ya, semua servis kami bergaransi hingga 90 hari.</p>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-slate-800">Bisa ditunggu?</h4>
+                    <p class="text-slate-500 text-sm mt-2">Bisa, untuk kerusakan ringan seperti ganti LCD & baterai.</p>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-slate-800">Harus booking dulu?</h4>
+                    <p class="text-slate-500 text-sm mt-2">Tidak wajib, tapi disarankan chat dulu biar lebih cepat.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 text-center bg-blue-500 text-white">
+        <h2 class="text-3xl font-extrabold mb-4">HP / Laptop Kamu Lagi Bermasalah?</h2>
+        <p class="mb-8 text-blue-100">Jangan tunggu makin parah, konsultasi gratis sekarang!</p>
+
+        <a href="https://wa.me/628123456789" 
+        class="bg-white text-blue-500 px-8 py-4 rounded-2xl font-bold shadow-lg hover:bg-blue-50 transition">
+            <i class="fab fa-whatsapp mr-2"></i> Chat Sekarang
+        </a>
+    </section>
+
+    <footer class="bg-slate-900 text-slate-300 pt-20 pb-10 px-6">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+
+            <!-- Brand -->
+            <div>
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="bg-blue-500 p-2 rounded-xl text-white">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <span class="text-xl font-extrabold text-white">KONTER<span class="text-blue-400">24</span></span>
+                </div>
+                <p class="text-sm text-slate-400 leading-relaxed">
+                    Jasa servis HP & Laptop cepat, transparan, dan bergaransi. Ditangani teknisi berpengalaman dengan standar profesional.
+                </p>
+            </div>
+
+            <!-- Layanan -->
+            <div>
+                <h4 class="text-white font-bold mb-4">Layanan</h4>
+                <ul class="space-y-2 text-sm">
+                    <li>Servis HP</li>
+                    <li>Servis Laptop</li>
+                    <li>Ganti LCD</li>
+                    <li>Ganti Baterai</li>
+                    <li>Upgrade SSD & RAM</li>
+                </ul>
+            </div>
+
+            <!-- Navigasi -->
+            <div>
+                <h4 class="text-white font-bold mb-4">Navigasi</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#layanan" class="hover:text-blue-400 transition">Layanan</a></li>
+                    <li><a href="#keunggulan" class="hover:text-blue-400 transition">Keunggulan</a></li>
+                    <li><a href="#harga" class="hover:text-blue-400 transition">Harga</a></li>
+                    <li><a href="#gallery" class="hover:text-blue-400 transition">Gallery</a></li>
+                    <li><a href="#lokasi" class="hover:text-blue-400 transition">Lokasi</a></li>
+                </ul>
+            </div>
+
+            <!-- Kontak -->
+            <div>
+                <h4 class="text-white font-bold mb-4">Kontak</h4>
+                <ul class="space-y-3 text-sm">
+                    <li class="flex items-center gap-3">
+                        <i class="fas fa-map-marker-alt text-blue-400"></i>
+                        <span>Surabaya, Jawa Timur</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <i class="fas fa-phone text-blue-400"></i>
+                        <span>0812-3456-7890</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <i class="fab fa-whatsapp text-green-400"></i>
+                        <span>Chat WhatsApp</span>
+                    </li>
+                </ul>
+
+                <!-- Social -->
+                <div class="flex gap-4 mt-6">
+                    <a href="#" class="w-10 h-10 bg-white/5 flex items-center justify-center rounded-xl hover:bg-blue-500 transition">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 bg-white/5 flex items-center justify-center rounded-xl hover:bg-blue-500 transition">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 bg-white/5 flex items-center justify-center rounded-xl hover:bg-blue-500 transition">
+                        <i class="fab fa-tiktok"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Bottom -->
+        <div class="border-t border-white/10 mt-16 pt-6 text-center text-sm text-slate-500">
+            <p>© 2026 KONTER SERVIS 24. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            if (mobileMenu.classList.contains('scale-y-0')) {
+                mobileMenu.classList.remove('scale-y-0', 'opacity-0');
+                mobileMenu.classList.add('scale-y-100', 'opacity-100');
+            } else {
+                mobileMenu.classList.remove('scale-y-100', 'opacity-100');
+                mobileMenu.classList.add('scale-y-0', 'opacity-0');
+            }
+        });
+    </script>
+
+</body>
+</html>
